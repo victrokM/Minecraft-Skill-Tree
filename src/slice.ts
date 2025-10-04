@@ -32,10 +32,10 @@ const initialState: SliceState = {
 export const fetchAndNormalizeAchievements = createAsyncThunk(
   "Minecraft-Skill-Tree/fetchAndNormalize",
   async (_, { rejectWithValue }) => {
-    const URL = "https://minecraft.capta.co/BaseSkillTree.json";
+    const URL = import.meta.env.VITE_API_URL as string;
 
     try {
-      const response = await fetch(URL);
+      const response = await fetch(URL ?? "");
       if (response.ok) {
         const rawData = (await response.json()) as RawAchievement;
         return normalizeAchievementsTree(rawData);
