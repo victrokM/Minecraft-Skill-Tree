@@ -18,3 +18,6 @@ Este proyecto es una réplica del Árbol de Logros de Minecraft. La aplicación 
     ```
 3. **Acceder a la aplicación**:
    Una vez que el servidor esté en funcionamiento, abre tu navegador y ve a `http://localhost:3000` para ver la aplicación en acción.
+
+4. **Para cambiar la url del json**:
+   Agregar la carpeta .env en la raiz del proyecto exactamente como esta el .env.example

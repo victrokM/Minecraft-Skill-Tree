@@ -6,11 +6,11 @@ import {
   type NodeProps,
 } from "@xyflow/react";
 import Cube from "./Cube";
-import Modal from "./Modal";
+import Modal from "../Modal";
 import { useRef, useState } from "react";
-import { useAppDispatch, useAppSelector } from "../store";
-import { Actions } from "../slice";
-import { SkillData } from "../types/skillTree.inteface";
+import { useAppDispatch, useAppSelector } from "../../store";
+import { Actions } from "../../slice";
+import { SkillData } from "../../types/skillTree.inteface";
 
 export default function SkillNode({ data }: NodeProps<Node<SkillData>>) {
   const { imageUrl, size = 68, name, description } = data;

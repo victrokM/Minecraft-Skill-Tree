@@ -1,6 +1,6 @@
 import { ReactFlow } from "@xyflow/react";
 import "@xyflow/react/dist/style.css";
-import SkillNode from "../Skillnode";
+import SkillNode from "../SkillNode/Skillnode";
 import CustomOutlineStepEdge from "../CustomOutlineStepEdge";
 import { useEffect, useMemo } from "react";
 import { Actions } from "../../slice";
